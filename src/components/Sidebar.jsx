@@ -20,7 +20,6 @@ const sections = [
         children: [
           {title: "POS / New Order", path: "/orders/pos"},
           {title: "Orders List", path: "/orders"},
-          {title: "Order Details", path: "/orders/details"},
           {title: "Delivery / Takeaway", path: "/delivery"},],
       },
       {
@@ -58,7 +57,6 @@ const sections = [
         title: "Staff", icon: Users,
         children: [
           {title: "Staff List", path: "/staff"},
-          {title: "Staff Details", path: "/staff/details"},
           {title: "Shifts", path: "/shifts"},
           {title: "Attendance", path: "/attendance"},
           {title: "Payroll", path: "/payroll" },],
@@ -67,7 +65,6 @@ const sections = [
         title: "Customers", icon: UserRound,
         children: [
           {title: "Customers List", path: "/customers"},
-          {title: "Customer Details", path: "/customers/details"},
           {title: "Loyalty & Coupons", path: "/loyalty"},
           {title: "Reviews", path: "/reviews"},],
       },],
@@ -160,7 +157,7 @@ function Sidebar({onLogout, isOpen = false, onClose, user = {},}) {
             <X size={21} />
           </button>
         </div>
-        //nav
+        {/*nav*/}
         <nav className=" min-h-0 flex-1 space-y-7 overflow-y-auto overflow-x-hidden pb-4 pr-1 [scrollbar-width:thin]
           [scrollbar-color:#E5D5CB_transparent] [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-track]:bg-transparent
           [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#E5D5CB] [&::-webkit-scrollbar-thumb:hover]:bg-[#FE6B1F]">
